@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Characters — n.oc</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/characters.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">n<span>.</span>oc</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="characters.html" class="active">Characters</a>
+        <a href="universe.html">Universe</a>
+        <a href="log.html">Log</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html">Home</a>
+    <a href="characters.html" class="active">Characters</a>
+    <a href="universe.html">Universe</a>
+    <a href="log.html">Log</a>
+  </div>
+
+  <!-- ===== MAIN ===== -->
+  <main class="page-wrapper">
+
+    <div class="page-header">
+      <span class="tag">Character Archive</span>
+      <h1>Characters</h1>
+      <p>창작 세계를 살아가는 오리지널 캐릭터들의 도감입니다.<br />카드를 클릭하면 상세 프로필을 확인할 수 있습니다.</p>
+    </div>
+
+    <!-- 필터 바 -->
+    <div class="char-filter-bar">
+      <button class="filter-btn active" data-filter="all">전체</button>
+      <button class="filter-btn" data-filter="main">주인공</button>
+      <button class="filter-btn" data-filter="sub">조연</button>
+      <button class="filter-btn" data-filter="side">단역</button>
+    </div>
+
+    <!-- 캐릭터 그리드 -->
+    <div class="char-grid" id="charGrid">
+      <!-- JS로 동적 렌더링 -->
+    </div>
+
+  </main>
+
+  <!-- ===== CHARACTER MODAL ===== -->
+  <div class="modal-overlay" id="charModal" role="dialog" aria-modal="true" aria-labelledby="modalCharName">
+    <div class="modal-box char-modal-box">
+      <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+
+      <div class="char-modal-header">
+        <div class="char-modal-img-wrap">
+          <div class="char-modal-img" id="modalImg"></div>
+        </div>
+        <div class="char-modal-headline">
+          <div class="char-modal-badges" id="modalBadges"></div>
+          <h2 class="char-modal-name" id="modalCharName"></h2>
+          <p class="char-modal-alias" id="modalAlias"></p>
+          <div class="char-modal-stats" id="modalStats"></div>
+        </div>
+      </div>
+
+      <div class="char-modal-body">
+        <div class="char-modal-section" id="modalAppearance">
+          <h4>외관</h4>
+          <p id="modalAppearanceText"></p>
+        </div>
+        <div class="char-modal-section" id="modalPersonality">
+          <h4>성격</h4>
+          <p id="modalPersonalityText"></p>
+        </div>
+        <div class="char-modal-section" id="modalBackground">
+          <h4>서사</h4>
+          <p id="modalBackgroundText"></p>
+        </div>
+        <div class="char-modal-section" id="modalRelations">
+          <h4>주요 관계</h4>
+          <div class="relation-list" id="modalRelationList"></div>
+        </div>
+        <div class="char-modal-section" id="modalKeywords">
+          <h4>키워드</h4>
+          <div class="keyword-list" id="modalKeywordList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>© 2025 <strong>n.oc</strong> — All characters and stories are original works.</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/characters.js"></script>
+</body>
+</html>

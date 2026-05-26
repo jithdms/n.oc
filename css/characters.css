@@ -1,0 +1,323 @@
+/* =========================================
+   CHARACTERS PAGE STYLES
+   ========================================= */
+
+/* --- Filter Bar --- */
+.char-filter-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.filter-btn {
+  padding: 7px 18px;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-text-light);
+  background: var(--color-card);
+  border: 1.5px solid var(--color-border);
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.filter-btn:hover {
+  border-color: var(--color-main);
+  color: var(--color-main);
+}
+
+.filter-btn.active {
+  background: var(--color-main);
+  color: #fff;
+  border-color: var(--color-main);
+}
+
+/* --- Character Grid --- */
+.char-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* --- Character Card (Polaroid Style) --- */
+.char-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition);
+  position: relative;
+}
+
+.char-card:hover {
+  transform: translateY(-6px) rotate(0.5deg);
+  box-shadow: var(--shadow-md);
+}
+
+.char-card-img-wrap {
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--color-sub) 0%, var(--color-sub-dark) 100%);
+  position: relative;
+}
+
+.char-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.char-card:hover .char-card-img {
+  transform: scale(1.05);
+}
+
+.char-card-img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  color: var(--color-main-light);
+}
+
+.char-card-role-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(255,255,255,0.9);
+  color: var(--color-main);
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+  backdrop-filter: blur(4px);
+}
+
+.char-card-body {
+  padding: 14px 16px 16px;
+}
+
+.char-card-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.char-card-alias {
+  font-size: 0.78rem;
+  color: var(--color-text-light);
+  margin-bottom: 8px;
+}
+
+.char-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.char-card-tags .badge {
+  font-size: 0.65rem;
+}
+
+/* --- Modal: Character --- */
+.char-modal-box {
+  position: relative;
+  padding: 0;
+}
+
+.char-modal-header {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 0;
+  background: linear-gradient(135deg, var(--color-sub) 0%, var(--color-card) 100%);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  overflow: hidden;
+}
+
+.char-modal-img-wrap {
+  background: linear-gradient(160deg, var(--color-sub-dark) 0%, var(--color-sub) 100%);
+  aspect-ratio: 3/4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.char-modal-img {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+  color: var(--color-main-light);
+}
+
+.char-modal-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.char-modal-headline {
+  padding: 32px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.char-modal-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.char-modal-name {
+  font-family: var(--font-deco);
+  font-size: 2rem;
+  color: var(--color-text);
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.char-modal-alias {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  margin-bottom: 16px;
+}
+
+.char-modal-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-main);
+}
+
+.stat-value {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+/* Modal Body */
+.char-modal-body {
+  padding: 28px 32px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.char-modal-section h4 {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-main);
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.char-modal-section p {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+/* Relations */
+.relation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.relation-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--color-sub);
+  border-radius: var(--radius-md);
+}
+
+.relation-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.relation-name {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-text);
+  min-width: 80px;
+}
+
+.relation-desc {
+  font-size: 0.82rem;
+  color: var(--color-text-light);
+}
+
+/* Keywords */
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.keyword-tag {
+  padding: 5px 14px;
+  border-radius: var(--radius-full);
+  background: rgba(102, 153, 102, 0.1);
+  color: var(--color-main);
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid rgba(102, 153, 102, 0.25);
+}
+
+/* --- Hidden card (filter) --- */
+.char-card.hidden {
+  display: none;
+}
+
+/* =========================================
+   RESPONSIVE — CHARACTERS
+   ========================================= */
+@media (max-width: 640px) {
+  .char-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .char-modal-header {
+    grid-template-columns: 1fr;
+  }
+
+  .char-modal-img-wrap {
+    aspect-ratio: 16/9;
+  }
+
+  .char-modal-body {
+    padding: 20px 20px 28px;
+  }
+}

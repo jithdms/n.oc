@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reader — n.oc</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/viewer.css" />
+</head>
+<body class="viewer-body" data-theme="light">
+
+  <!-- ===== VIEWER HEADER ===== -->
+  <header class="viewer-header" id="viewerHeader">
+    <div class="viewer-header-inner">
+      <a href="universe.html#episodes" class="viewer-back-btn" id="backBtn">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        목록으로
+      </a>
+      <div class="viewer-title-area">
+        <span class="viewer-series-name" id="viewerSeriesName"></span>
+        <span class="viewer-ep-title" id="viewerEpTitle"></span>
+      </div>
+      <button class="viewer-settings-btn" id="settingsBtn" aria-label="뷰어 설정">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+          <circle cx="9" cy="9" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M9 1.5v2M9 14.5v2M1.5 9h2M14.5 9h2M3.7 3.7l1.4 1.4M12.9 12.9l1.4 1.4M3.7 14.3l1.4-1.4M12.9 5.1l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== SETTINGS PANEL ===== -->
+  <div class="settings-panel" id="settingsPanel">
+    <div class="settings-inner">
+      <div class="settings-group">
+        <span class="settings-label">글자 크기</span>
+        <div class="font-size-controls">
+          <button class="font-btn" id="fontDecrease">A−</button>
+          <span class="font-size-display" id="fontSizeDisplay">18</span>
+          <button class="font-btn" id="fontIncrease">A+</button>
+        </div>
+      </div>
+      <div class="settings-group">
+        <span class="settings-label">테마</span>
+        <div class="theme-controls">
+          <button class="theme-btn active" data-theme="light" title="밝은 배경">☀</button>
+          <button class="theme-btn" data-theme="sepia" title="세피아">📜</button>
+          <button class="theme-btn" data-theme="dark" title="다크 모드">🌙</button>
+        </div>
+      </div>
+      <div class="settings-group">
+        <span class="settings-label">줄 간격</span>
+        <div class="line-height-controls">
+          <button class="lh-btn active" data-lh="1.6">좁게</button>
+          <button class="lh-btn" data-lh="1.8">보통</button>
+          <button class="lh-btn" data-lh="2.0">넓게</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== VIEWER MAIN ===== -->
+  <main class="viewer-main">
+
+    <!-- 에피소드 메타 -->
+    <div class="viewer-meta" id="viewerMeta">
+      <div class="viewer-meta-inner">
+        <div class="viewer-ep-info">
+          <span class="viewer-ep-num" id="viewerEpNum"></span>
+          <h1 class="viewer-ep-full-title" id="viewerEpFullTitle"></h1>
+          <p class="viewer-ep-date" id="viewerEpDate"></p>
+        </div>
+        <hr class="viewer-divider" />
+      </div>
+    </div>
+
+    <!-- 본문 -->
+    <article class="viewer-content" id="viewerContent">
+      <div class="viewer-loading" id="viewerLoading">
+        <div class="loading-spinner"></div>
+        <p>불러오는 중...</p>
+      </div>
+    </article>
+
+    <!-- 하단 네비게이션 -->
+    <nav class="viewer-nav-bottom" id="viewerNavBottom">
+      <a href="#" class="viewer-nav-btn prev-btn" id="prevEpBtn">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        이전 화
+      </a>
+      <a href="universe.html#episodes" class="viewer-nav-btn list-btn">
+        목록
+      </a>
+      <a href="#" class="viewer-nav-btn next-btn" id="nextEpBtn">
+        다음 화
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </nav>
+
+    <!-- 스크롤 진행 바 -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+  </main>
+
+  <script src="js/nav.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/viewer.js"></script>
+</body>
+</html>

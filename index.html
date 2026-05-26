@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>n.oc — 오리지널 캐릭터 & 소설 아카이브</title>
+  <meta name="description" content="창작 세계관, 오리지널 캐릭터, 소설 본문을 기록하는 개인 아카이빙 사이트입니다." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">n<span>.</span>oc</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="characters.html">Characters</a>
+        <a href="universe.html">Universe</a>
+        <a href="log.html">Log</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html" class="active">Home</a>
+    <a href="characters.html">Characters</a>
+    <a href="universe.html">Universe</a>
+    <a href="log.html">Log</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-eyebrow">✦ Original Characters & Novels</p>
+        <h1 class="hero-title">
+          <em>n.oc</em>
+        </h1>
+        <p class="hero-desc">
+          창작 세계관과 오리지널 캐릭터, 소설 본문을 기록하는<br />
+          조용하고 아늑한 개인 아카이브입니다.
+        </p>
+        <div class="hero-actions">
+          <a href="characters.html" class="btn btn-primary">캐릭터 도감 보기</a>
+          <a href="universe.html" class="btn btn-outline">소설 읽기</a>
+        </div>
+      </div>
+      <div class="hero-deco">
+        <div class="hero-deco-card card-1">
+          <div class="deco-dot"></div>
+          <span>Characters</span>
+        </div>
+        <div class="hero-deco-card card-2">
+          <div class="deco-dot"></div>
+          <span>Novels</span>
+        </div>
+        <div class="hero-deco-card card-3">
+          <div class="deco-dot"></div>
+          <span>Universe</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="page-wrapper">
+
+    <!-- 최신 업데이트 -->
+    <section class="home-section">
+      <h2 class="section-title">Recent Updates</h2>
+      <div class="updates-grid" id="recentUpdates">
+        <!-- JS로 동적 렌더링 -->
+        <div class="update-skeleton"></div>
+        <div class="update-skeleton"></div>
+        <div class="update-skeleton"></div>
+      </div>
+    </section>
+
+    <!-- 캐릭터 하이라이트 -->
+    <section class="home-section">
+      <h2 class="section-title">Characters</h2>
+      <div class="char-highlight-grid" id="charHighlight">
+        <!-- JS로 동적 렌더링 -->
+      </div>
+      <div class="section-more">
+        <a href="characters.html" class="btn btn-ghost">모든 캐릭터 보기 →</a>
+      </div>
+    </section>
+
+    <!-- 소설 미리보기 -->
+    <section class="home-section">
+      <h2 class="section-title">Latest Episodes</h2>
+      <div class="episode-preview-list" id="latestEpisodes">
+        <!-- JS로 동적 렌더링 -->
+      </div>
+      <div class="section-more">
+        <a href="universe.html" class="btn btn-ghost">전체 에피소드 목록 →</a>
+      </div>
+    </section>
+
+    <!-- 세계관 소개 배너 -->
+    <section class="world-banner">
+      <div class="world-banner-inner">
+        <div class="world-banner-text">
+          <span class="badge">Universe</span>
+          <h3>세계관 들여다보기</h3>
+          <p>창작 세계의 지도, 마법 체계, 역사 연표를 백과사전 형식으로 정리해두었습니다.</p>
+          <a href="universe.html#worldbuilding" class="btn btn-primary" style="margin-top:16px;">세계관 안내 보기</a>
+        </div>
+        <div class="world-banner-deco">
+          <div class="world-orb"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>© 2025 <strong>n.oc</strong> — All characters and stories are original works.</p>
+    <p style="margin-top:4px;">Crafted with 🌿 for archiving.</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

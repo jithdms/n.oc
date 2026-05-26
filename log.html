@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log — n.oc</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/log.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">n<span>.</span>oc</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="characters.html">Characters</a>
+        <a href="universe.html">Universe</a>
+        <a href="log.html" class="active">Log</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html">Home</a>
+    <a href="characters.html">Characters</a>
+    <a href="universe.html">Universe</a>
+    <a href="log.html" class="active">Log</a>
+  </div>
+
+  <!-- ===== MAIN ===== -->
+  <main class="page-wrapper">
+
+    <div class="page-header">
+      <span class="tag">Fragment Log</span>
+      <h1>조각 기록장</h1>
+      <p>설정 스케치, 짧은 썰, 일러스트 등 가벼운 창작 조각들을 시간순으로 기록합니다.</p>
+    </div>
+
+    <!-- 태그 필터 -->
+    <div class="log-filter-bar" id="logFilterBar">
+      <button class="filter-btn active" data-tag="all">전체</button>
+      <!-- JS로 태그 동적 추가 -->
+    </div>
+
+    <!-- 로그 타임라인 -->
+    <div class="log-timeline" id="logTimeline">
+      <!-- JS로 동적 렌더링 -->
+    </div>
+
+  </main>
+
+  <!-- ===== 이미지 라이트박스 ===== -->
+  <div class="lightbox-overlay" id="lightboxOverlay">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>© 2025 <strong>n.oc</strong> — All characters and stories are original works.</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/log.js"></script>
+</body>
+</html>
